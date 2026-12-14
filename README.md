@@ -1,7 +1,5 @@
 # Online Book Reselling: back end and database
 
-Node.js + Express + MySQL, written to **SRS 2.0** (Online Book Reselling).
-It exposes a JSON REST API; the React front end only has to call it.
 
 | Folder | What is in it |
 |---|---|
