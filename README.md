@@ -113,12 +113,4 @@ npm test
 | `docs/BACKEND.md` | Back-end and database handoff notes |
 | `db/schema.sql` | The 8 tables of SRS Appendix B.2 and the starting categories |
 
-## Roadmap
 
-- Deploy to a hosted server
-- Connect a real payment provider (the gateway is behind an adapter, and the sandbox provider is used for the demo)
-- Ratings, reviews, order cancellation and refunds
-
-## Team
-
-Built by a team of 7. Maintained by Omar.
