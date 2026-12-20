@@ -1,6 +1,6 @@
 # Online Book Reselling
 
-Online Book Reselling is a full-stack web marketplace where registered users buy and resell second-hand books. Each listing is a single physical copy: once it is sold, it is gone. Administrators monitor books, users and transactions through a read-only dashboard but cannot buy or sell.
+Online Book Reselling is a full-stack web marketplace where registered users buy and resell second-hand books. Each listing is a single physical copy: once it is sold, it is gone. Administrators monitor books, users and transactions  but cannot buy or sell.
 
 The project was built by a team of 7 for a university course. It follows a written Software Requirements Specification (SRS), and every requirement is mapped to an API endpoint in `docs/SRS-COMPLIANCE.md`.
 
