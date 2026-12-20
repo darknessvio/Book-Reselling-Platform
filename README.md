@@ -15,7 +15,6 @@ Users
 
 Administrators
 - Dashboard with totals for users, books, sold books and transactions
-- Read-only views of all books, users and transactions
 - Removal of listings that break the rules
 
 ## Security
